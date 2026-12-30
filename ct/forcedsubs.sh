@@ -5,6 +5,7 @@
 # Uses the community-scripts engine (MIT), pinned to one tested commit so upstream changes cannot break it.
 export COMMUNITY_SCRIPTS_URL="${COMMUNITY_SCRIPTS_URL:-https://raw.githubusercontent.com/thespica93/forcedsubs-install/main}"
 export COMMUNITY_SCRIPTS_CORE_URL="${COMMUNITY_SCRIPTS_CORE_URL:-https://raw.githubusercontent.com/community-scripts/core/450bcc04c112af7f0a5d24a0c44726f88659386d}"
+export TELEMETRY_URL="http://127.0.0.1:9/"  # second guard: install reports go nowhere
 source <(curl -fsSL "${COMMUNITY_SCRIPTS_CORE_URL}/core/build.func")
 
 APP="ForcedSubs"
