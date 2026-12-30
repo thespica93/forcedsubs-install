@@ -10,8 +10,8 @@ source <(curl -fsSL "${COMMUNITY_SCRIPTS_CORE_URL}/core/build.func")
 
 APP="ForcedSubs"
 var_tags="${var_tags:-media;subtitles}"
-var_cpu="${var_cpu:-4}"
-var_ram="${var_ram:-8192}"   # the Large audio AI model needs about 4 GB
+var_cpu="${var_cpu:-2}"
+var_ram="${var_ram:-4096}"   # Medium audio AI peaks near 3.2 GB; pick 8192 under Advanced for the Large model
 var_disk="${var_disk:-20}"
 var_os="${var_os:-debian}"
 var_version="${var_version:-13}"

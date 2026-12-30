@@ -35,7 +35,6 @@ services:
       - config:/config
       - versions:/versions
       - /data/media:/data/media
-    mem_limit: 7g
 
 volumes:
   config:
