@@ -15,7 +15,12 @@ It creates a Debian 13 container (2 cores, 4 GB RAM, 20 GB disk; change them und
 installs Docker and ForcedSubs, and downloads the audio AI model. It asks for the folder on the
 host that holds your media, the same files Sonarr and Radarr see.
 
-Then open `http://<container IP>:9930`.
+Then open `http://<container IP>:9930`. The first visit asks you to create a username and password,
+then shows the setup steps. Scans run on their own (every 60 minutes by default); connect Sonarr,
+Radarr and Bazarr on the Settings page so new files are checked at once.
+
+Forgot the password? In the container's console run
+`docker exec forcedsubs rm /config/auth.json`, then open the page again to create a new one.
 
 The audio AI uses the Medium model by default. To use Large (better on some lines, about 1.5x slower),
 give the container 8 GB under Advanced, then choose Large in Settings.
