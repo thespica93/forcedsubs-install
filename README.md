@@ -11,7 +11,7 @@ Run this in the Proxmox host shell (node > Shell):
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/thespica93/forcedsubs-install/main/ct/forcedsubs.sh)"
 ```
 
-It creates a Debian 13 container (2 cores, 4 GB RAM, 20 GB disk; change them under Advanced),
+It creates a Debian 13 container (4 cores, 4 GB RAM, 20 GB disk; change them under Advanced),
 installs Docker and ForcedSubs, and downloads the audio AI model. It asks for the folder on the
 host that holds your media, the same files Sonarr and Radarr see.
 
