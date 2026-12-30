@@ -48,6 +48,9 @@ msg_ok "Installed ForcedSubs"
 msg_info "Downloading the audio AI model (Medium, about 1.5 GB)"
 $STD docker exec forcedsubs python -c "import run; from faster_whisper import WhisperModel; WhisperModel('medium', device='cpu', compute_type='int8', download_root=run.MODELS_DIR)"
 msg_ok "Audio AI model ready"
+msg_info "Downloading the text translators (about 300 MB)"
+$STD docker exec forcedsubs python -c "import run; from huggingface_hub import snapshot_download; [snapshot_download(r, revision=v, cache_dir=run.MODELS_DIR) for r, v in run.TEXT_MODELS.values()]"
+msg_ok "Text translators ready"
 
 motd_ssh
 customize

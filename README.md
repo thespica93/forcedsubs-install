@@ -33,3 +33,10 @@ In the container's console, run `update`.
 
 The installer uses the [community-scripts](https://github.com/community-scripts) engine (MIT).
 ForcedSubs is not a community-scripts project; please report problems here, not to them.
+
+## Credits
+
+- Audio AI: OpenAI Whisper (MIT) through faster-whisper and CTranslate2 (MIT)
+- Typed-text translation: Opus-MT models by Helsinki-NLP, University of Helsinki (Apache-2.0), CTranslate2 conversion by gaudi
+- Character names: [TVmaze](https://www.tvmaze.com/api) (CC BY-SA)
+- FFmpeg (LGPL/GPL)
